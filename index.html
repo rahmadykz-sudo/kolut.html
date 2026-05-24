@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita Modern</title>
+ 
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <!-- 1. HEADER & NAVBAR -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50 backdrop-blur-md bg-white/90">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-black tracking-tight text-indigo-600">KOLUT<span class="text-slate-900">NEWS</span></span>
+                </div>
+                <!-- Navigation -->
+                <nav class="hidden md:flex space-x-8 text-sm font-semibold text-slate-600">
+                    <a href="#" class="text-indigo-600 border-b-2 border-indigo-600 pb-1">Terbaru</a>
+                    <a href="#" class="hover:text-indigo-600 transition">Teknologi</a>
+                    <a href="#" class="hover:text-indigo-600 transition">Bisnis</a>
+                    <a href="#" class="hover:text-indigo-600 transition">Gaya Hidup</a>
+                    <a href="#" class="hover:text-indigo-600 transition">Sains</a>
+                </nav>
+                <!-- Search / Action -->
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 text-slate-400 hover:text-slate-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+                    </button>
+                    <a href="#" class="hidden sm:inline-block bg-slate-900 text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-full hover:bg-indigo-600 transition">Langganan</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+            <div class="lg:col-span-2 group cursor-pointer">
+                <div class="relative overflow-hidden rounded-2xl bg-slate-200 aspect-[16/10] mb-4 shadow-sm">
+                    <img src="Impostor Gelap20260524_103651_Selebgram 7🔥AUTO (UW & EIS) By Impostor Gelap.jpg" 
+                         alt="Berita Utama" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500 ease-out">
+                    <span class="absolute top-4 left-4 bg-indigo-600 text-white text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-md backdrop-blur-sm bg-indigo-600/90">Loading Poin</span>
+                </div>
+                <div>
+                    <div class="flex items-center space-x-2 text-xs font-medium text-slate-500 mb-2">
+                        <span>Rahmad Mustaqim</span>
+                        <span>•</span>
+                        <span>2 Jam yang lalu</span>
+                    </div>
+                    <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight group-hover:text-indigo-600 transition mb-3">
+                        Industri Pertambangan Nikel di Kawasan Sulawesi Tenggara Kembali Aktif
+                    </h1>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed line-clamp-3">
+                         PT.Nusantara Daya Jaya sudah mulai beroperasi kembali setelah masa RKAB habis.
+                        tepat pada kamis, 24 mei 2026.
+                    </p>
+                    <h2>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed line-clamp-4">
+                        PT.Nusantara Daya Jaya memuali kembali aktivitas hauling dikawasan IUP PT.Kasmar Tiar Raya,
+                        Demi keselamatan pengguna jalan di desa Mosiku dan sekitarnya di harap berhati-hati di area perlintasan kendaraan tambang.
+                    </p> 
+                    </h2>
+
+                </div>
+            </div>
+
+            <!-- Berita Sampingan Tanpa Foto / Pendukung -->
+            <div class="space-y-6 border-t lg:border-t-0 lg:border-l border-slate-200 lg:pl-8">
+                <h3 class="text-xs font-black uppercase tracking-widest text-slate-400 mb-4">Sedang Hangat</h3>
+                
+                <!-- Item 1 -->
+                <div class="group cursor-pointer pb-6 border-b border-slate-100">
+                    <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider block mb-1">Bisnis</span>
+                    <h4 class="font-bold text-base text-slate-900 group-hover:text-indigo-600 transition line-clamp-2">Saham Teknologi Hijau Melonjak Drastis Pasca Regulasi Karbon Baru Disahkan</h4>
+                    <span class="text-xs text-slate-400 block mt-1">4 Jam yang lalu</span>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="group cursor-pointer pb-6 border-b border-slate-100">
+                    <span class="text-xs font-bold text-amber-600 uppercase tracking-wider block mb-1">Kesehatan</span>
+                    <h4 class="font-bold text-base text-slate-900 group-hover:text-indigo-600 transition line-clamp-2">Studi Baru Menemukan Hubungan Erat Antara Pola Tidur Konsisten dan Produktivitas Kerja</h4>
+                    <span class="text-xs text-slate-400 block mt-1">6 Jam yang lalu</span>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="group cursor-pointer">
+                    <span class="text-xs font-bold text-purple-600 uppercase tracking-wider block mb-1">Gaya Hidup</span>
+                    <h4 class="font-bold text-base text-slate-900 group-hover:text-indigo-600 transition line-clamp-2">Tren Desain Rumah Minimalis 2026: Kembali ke Material Alami dan Ruang Terbuka</h4>
+                    <span class="text-xs text-slate-400 block mt-1">1 Hari yang lalu</span>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-200 my-12">
+
+        <!-- 3. GRID BERITA SEKUNDER (DENGAN FOTO KECIL) -->
+        <section class="mb-16">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-xl sm:text-2xl font-black tracking-tight text-slate-900">Rekomendasi Untuk Anda</h2>
+                <a href="#" class="text-sm font-bold text-indigo-600 hover:text-indigo-700 transition flex items-center space-x-1">
+                    <span>Lihat Semua</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Kartu Berita 1 -->
+                <div class="group cursor-pointer flex flex-col justify-between">
+                    <div>
+                        <div class="relative overflow-hidden rounded-xl bg-slate-200 aspect-[16/10] mb-4">
+                            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80" 
+                                 alt="Berita 1" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500 ease-out">
+                        </div>
+                        <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider block mb-1">Sains</span>
+                        <h3 class="font-bold text-lg text-slate-900 leading-snug group-hover:text-indigo-600 transition line-clamp-2 mb-2">
+                            Teleskop Luar Angkasa Menangkap Gambar Galaksi Tertua di Alam Semesta
+                        </h3>
+                    </div>
+                    <span class="text-xs text-slate-400 mt-2">Siti Aminah • 3 Jam yang lalu</span>
+                </div>
+
+                <!-- Kartu Berita 2 -->
+                <div class="group cursor-pointer flex flex-col justify-between">
+                    <div>
+                        <div class="relative overflow-hidden rounded-xl bg-slate-200 aspect-[16/10] mb-4">
+                            <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&w=600&q=80" 
+                                 alt="Berita 2" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500 ease-out">
+                        </div>
+                        <span class="text-xs font-bold text-rose-600 uppercase tracking-wider block mb-1">Kreatif</span>
+                        <h3 class="font-bold text-lg text-slate-900 leading-snug group-hover:text-indigo-600 transition line-clamp-2 mb-2">
+                            Pameran Seni Digital Interaktif Terbesar Resmi Dibuka di Jakarta Pekan Ini
+                        </h3>
+                    </div>
+                    <span class="text-xs text-slate-400 mt-2">Budi Santoso • 5 Jam yang lalu</span>
+                </div>
+
+                <!-- Kartu Berita 3 -->
+                <div class="group cursor-pointer flex flex-col justify-between">
+                    <div>
+                        <div class="relative overflow-hidden rounded-xl bg-slate-200 aspect-[16/10] mb-4">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" 
+                                 alt="Berita 3" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500 ease-out">
+                        </div>
+                        <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider block mb-1">Finansial</span>
+                        <h3 class="font-bold text-lg text-slate-900 leading-snug group-hover:text-indigo-600 transition line-clamp-2 mb-2">
+                            Generasi Z Mulai Beralih ke Aplikasi Investasi Mikro untuk Amankan Masa Depan
+                        </h3>
+                    </div>
+                    <span class="text-xs text-slate-400 mt-2">Rian Dimas • 1 Hari yang lalu</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+  
+    <footer class="bg-slate-900 text-slate-400 py-12 mt-20 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between text-sm">
+            <div class="mb-4 sm:mb-0">
+                <span class="text-xl font-black tracking-tight text-white">KOLUT<span class="text-indigo-400">NEWS</span></span>
+                <p class="text-xs text-slate-500 mt-1">© 2026 Kolut News. Semua hak cipta dilindungi.</p>
+            </div>
+            <div class="flex space-x-6 text-xs uppercase tracking-wider font-bold">
+                <a href="#" class="hover:text-white transition">Tentang Kami</a>
+                <a href="#" class="hover:text-white transition">Redaksi</a>
+                <a href="#" class="hover:text-white transition">Pedoman Media</a>
+                <a href="#" class="hover:text-white transition">Kontak</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
